@@ -1,0 +1,6 @@
+:root{--agu-surface:#292530;--agu-text:#f8f7fa;--agu-border:#93899e;--agu-focus:#c9b8e6}
+.agu-glass{color:var(--agu-text);background:var(--agu-surface);border:1px solid var(--agu-border);border-radius:1rem;padding:1rem;box-sizing:border-box}
+.agu-glass :focus-visible,.agu-glass:focus-visible{outline:3px solid var(--agu-focus);outline-offset:3px}
+@supports ((backdrop-filter:blur(12px)) or (-webkit-backdrop-filter:blur(12px))){.agu-glass[data-translucent="true"]{background:rgba(41,37,48,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}}
+@media (prefers-reduced-transparency:reduce),(prefers-contrast:more){.agu-glass[data-translucent="true"]{background:var(--agu-surface);backdrop-filter:none;-webkit-backdrop-filter:none}}
+@media (forced-colors:active){.agu-glass{background:Canvas;color:CanvasText;border-color:CanvasText}.agu-glass :focus-visible,.agu-glass:focus-visible{outline-color:Highlight}}

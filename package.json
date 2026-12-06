@@ -1,0 +1,17 @@
+{
+  "name": "abuzaid-glass-ui",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "description": "Framework-independent glass surface CSS with solid fallback",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./glass.css": "./src/glass.css"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
