@@ -3,4 +3,4 @@
 .agu-glass :focus-visible,.agu-glass:focus-visible{outline:3px solid var(--agu-focus);outline-offset:3px}
 @supports ((backdrop-filter:blur(12px)) or (-webkit-backdrop-filter:blur(12px))){.agu-glass[data-translucent="true"]{background:rgba(41,37,48,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}}
 @media (prefers-reduced-transparency:reduce),(prefers-contrast:more){.agu-glass[data-translucent="true"]{background:var(--agu-surface);backdrop-filter:none;-webkit-backdrop-filter:none}}
-@media (forced-colors:active){.agu-glass{background:Canvas;color:CanvasText;border-color:CanvasText}.agu-glass :focus-visible,.agu-glass:focus-visible{outline-color:Highlight}}
+@media (forced-colors:active){.agu-glass,.agu-glass[data-translucent="true"]{background:Canvas;color:CanvasText;border-color:CanvasText;backdrop-filter:none;-webkit-backdrop-filter:none}.agu-glass :focus-visible,.agu-glass:focus-visible{outline-color:Highlight}}
