@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {surfaceAttributes} from '../src/index.mjs';
+test('opaque defaults preserved',()=>assert.deepEqual(surfaceAttributes(),{class:'agu-glass','data-translucent':'false','data-density':'comfortable','data-layout':'single'}));
+test('adaptive compact opt in',()=>assert.equal(surfaceAttributes({density:'compact',layout:'adaptive'})['data-layout'],'adaptive'));
+test('invalid options rejected',()=>{for(const x of [{density:'x'},{layout:'x'},{translucent:1}])assert.throws(()=>surfaceAttributes(x));});
+test('responsive CSS declarations',()=>{const css=readFileSync(new URL('../src/glass.css',import.meta.url),'utf8');assert.match(css,/minmax\(0,1fr\)/);assert.match(css,/overflow-wrap:anywhere/);});

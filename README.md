@@ -26,3 +26,5 @@ Source code is licensed under Apache-2.0; see LICENSE and NOTICE. The Coach Abuz
 
 ## Alpha.3 changes
 Forced-colors override now applies to translucent surfaces with sufficient specificity. CSS source assertions are not a substitute for browser accessibility testing.
+
+## 1.1.0-beta.1: opt-in surfaceAttributes with compact density and adaptive grid. Default opaque surface unchanged. CSS declaration tests only; computed layout and accessibility need browser validation.

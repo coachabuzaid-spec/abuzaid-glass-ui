@@ -8,3 +8,5 @@ Forced-colors override now applies to translucent surfaces with sufficient speci
 
 ## 0.1.0-alpha.2
 Initial public preview.
+
+## 1.1.0-beta.1 - Additive API and regression coverage; stable unchanged.
